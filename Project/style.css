@@ -1,0 +1,39 @@
+@font-face{
+    font-family:"Gill";
+    src:url(./Storm\ Gust.otf)
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#main{
+    height:900px;
+    
+    margin-left: 0px;
+    margin-right:0px;  
+    padding-left: 200px;
+    padding-right:150px;
+    background-image:url(./premium_photo-1737559694289-955ffb75cfac.avif);
+    background-size:cover;
+    background-position:center;
+    font-size:50px;
+    
+
+}
+bottom{
+    background:linear-gradient(red,black);
+    margin-left:200px;
+    margin-right:10px;
+    margin-top:190px;
+    margin-bottom:10px;
+    padding-left:10px;
+    padding-right:10px
+    
+    
+    
+}

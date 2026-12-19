@@ -1,0 +1,68 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:border-box;
+}
+html,body{
+    width:100%;
+    height:100%;
+}
+#car1{
+    position:relative;
+    width:400px;
+    height:400px;
+    background-color:brown;
+}
+#small{
+    position:absolute;
+    left:50%;
+    width:40px;
+    height:50px;
+    background-color:aqua;
+}
+#homepage{
+    width:100px;
+    height:100px;
+    background-color:black;
+}
+#side{
+    position:fixed;
+    width:400px;
+    height:456px;
+    right:0%;
+    background-color:blue;
+
+}
+#car2{
+    position:absolute;
+    left:50%;
+    width:350px;
+    height:250px;
+    background-color:aqua;
+}
+#car3{
+    width:400px;
+    height:300px;
+    background-color:aquamarine;
+}
+
+#parent{
+    width:100%;
+    background-color:blue;
+}
+#child{
+    width:100%;
+    height:2000px;
+    background-color:brown;
+}
+#child1{
+    width:100%;
+    height:2000px;
+    background-color:aqua;
+}
+#sticky{
+    position:fixed;
+    width:100px;
+    height:80px;
+    background-color:blueviolet;
+}

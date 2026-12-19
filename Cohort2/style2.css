@@ -1,0 +1,102 @@
+@font-face{
+    font-family:'Gill';
+    src:url(./Storm\ Gust.otf)
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+/* h1{
+    color: yellow;
+    background-color:black;
+    font-size: 100px;
+    font-family:Hey;
+    font-weight:400;
+    font-style:italic;
+    text-transform:capitalize;
+    text-align:center;
+
+}
+h2{
+    font-size:100px;
+    font-family:Hey;
+}
+#hero{
+    color: blue;
+    font-family:Gill;
+}
+#h1{
+    color: pink;
+}
+.lnct{
+    color: blue;
+}
+div{
+    color: rgb(42, 23, 23);
+    height:10000px;
+    width:10000px;
+    background-color:rgb(112, 34, 34);
+}
+
+#box1{
+    height:1000px;
+    width:1000px;
+    /* background:linear-gradient(to right bottom, orange,white,green,pink,blue); */
+    /* background:radial-gradient(red,blue,green) */
+    /* background: conic-gradient(red,white,yellow,blue,pink,royalblue)
+   
+} */ 
+
+/* #box2{
+    height:1000px;
+    width:1000px;
+    background-image:url(./premium_photo-1792090512044-4e9fee5d2782.avif);
+    background-size:cover;
+    background-position:center;
+}    
+body{
+    height:100%;
+    width:100%
+}
+#outer{
+    height:100px;
+    width:100px;
+    background-color:brown;
+}
+#inner{
+    height:60%px;
+    width:20%px;
+    background-color:rgb(224, 11, 43);
+} */
+
+#box3{
+    height:300px;
+    width:300px;
+    background-color:salmon;
+    margin:50px;
+    padding:20px;
+}
+#box4{ 
+    margin:100px;
+    padding: 15px 30px;
+    background-color:lightseagreen;
+    font-size:18px;
+    font-weight:600;
+    border:none;
+    border-radius:50px
+}
+#box{
+    height:150px;
+    width:150px;
+    background-color:aqua;
+    margin:50px;
+    
+
+}
